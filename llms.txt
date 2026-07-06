@@ -1,0 +1,38 @@
+# Geotechnik — Pforzheim
+
+> Geotechnical engineering services in Pforzheim, Deutschland.
+
+## Services
+- [Atterberg Grenzen](https://pforzheim.geotechnik.vip/atterberg-grenzen/)
+- [Aushub](https://pforzheim.geotechnik.vip/aushub/)
+- [Aushub Monitoring](https://pforzheim.geotechnik.vip/aushub-monitoring/)
+- [Bodenplatten](https://pforzheim.geotechnik.vip/bodenplatten/)
+- [Bodenverbesserung](https://pforzheim.geotechnik.vip/bodenverbesserung/)
+- [Erdbebenisolierung](https://pforzheim.geotechnik.vip/erdbebenisolierung/)
+- [Geophysik](https://pforzheim.geotechnik.vip/geophysik/)
+- [Grundungen](https://pforzheim.geotechnik.vip/grundungen/)
+- [Injektionen](https://pforzheim.geotechnik.vip/injektionen/)
+- [Korngrossenanalyse](https://pforzheim.geotechnik.vip/korngrossenanalyse/)
+- [Labor](https://pforzheim.geotechnik.vip/labor/)
+- [Labor In Situ](https://pforzheim.geotechnik.vip/labor-in-situ/)
+- [Masw](https://pforzheim.geotechnik.vip/masw/)
+- [Pfahle](https://pforzheim.geotechnik.vip/pfahle/)
+- [Plattendruckversuch](https://pforzheim.geotechnik.vip/plattendruckversuch/)
+- [Sandkegel Dichte](https://pforzheim.geotechnik.vip/sandkegel-dichte/)
+- [Schottersaulen](https://pforzheim.geotechnik.vip/schottersaulen/)
+- [Seismik](https://pforzheim.geotechnik.vip/seismik/)
+- [Seismische Mikrozonierung](https://pforzheim.geotechnik.vip/seismische-mikrozonierung/)
+- [Seismische Refraktion](https://pforzheim.geotechnik.vip/seismische-refraktion/)
+- [Spt Bohrung](https://pforzheim.geotechnik.vip/spt-bohrung/)
+- [Triaxialversuch](https://pforzheim.geotechnik.vip/triaxialversuch/)
+- [Untersuchung](https://pforzheim.geotechnik.vip/untersuchung/)
+- [Verflussigung](https://pforzheim.geotechnik.vip/verflussigung/)
+- [Weichbodentunnel](https://pforzheim.geotechnik.vip/weichbodentunnel/)
+- [Widerstand](https://pforzheim.geotechnik.vip/widerstand/)
+
+## Contact
+- Website: https://pforzheim.geotechnik.vip/
+
+## About
+This site provides geotechnical engineering services in Pforzheim, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
